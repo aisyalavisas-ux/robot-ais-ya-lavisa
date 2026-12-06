@@ -1,0 +1,16 @@
+# Build files
+build/
+install/
+log/
+
+# Robot data
+*.bag
+*.db3
+
+# Environment
+.env
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
